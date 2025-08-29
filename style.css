@@ -1,0 +1,7 @@
+body {
+    background: #f8f9fa;
+}
+.completed {
+    text-decoration: line-through;
+    color: #6c757d;
+}
